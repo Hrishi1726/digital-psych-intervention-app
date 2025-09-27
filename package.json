@@ -1,0 +1,47 @@
+{
+  "name": "digital-psych-intervention-app",
+  "version": "1.0.0",
+  "description": "A mobile application for digital psychological interventions, featuring AI-guided support, booking systems, and peer support.",
+  "main": "src/App.tsx",
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@react-navigation/native": "^6.1.18",
+    "@react-navigation/stack": "^6.3.29",
+    "axios": "^0.21.1",
+    "formik": "^2.2.6",
+    "react": "18.2.0",
+    "react-native": "0.74.1",
+    "react-native-gesture-handler": "^2.16.2",
+    "react-native-reanimated": "^3.11.0",
+    "react-native-safe-area-context": "^4.10.1",
+    "react-native-screens": "^3.31.1",
+    "react-redux": "^7.2.6",
+    "redux": "^4.1.0",
+    "yup": "^0.32.9"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.15.0",
+    "@babel/preset-typescript": "^7.15.0",
+    "@types/react": "^18.3.3",
+    "@types/react-native": "^0.73.0",
+    "@types/react-redux": "^7.1.33",
+    "babel-plugin-module-resolver": "^5.0.2",
+    "eslint": "^7.15.0",
+    "jest": "^27.0.6",
+    "react-native-dotenv": "^3.4.11",
+    "typescript": "^4.4.3"
+  },
+  "jest": {
+    "preset": "react-native",
+    "transform": {
+      "^.+\\.(js|jsx|ts|tsx)$": "babel-jest"
+    }
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,32 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Env files
+.env
+.env.local
+
+# IDE files
+.idea/
+.vscode/
+
+# Build artifacts
+android/app/build/
+android/build/
+ios/build/
+
+# Metro
+.metro-cache/
+
+# Jest
+coverage/
+
+# macOS
+.DS_Store
+
+# Other
+*.pem
+
+# Temporary files
+*.tmp
