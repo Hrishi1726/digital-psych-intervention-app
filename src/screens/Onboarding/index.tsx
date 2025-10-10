@@ -1,40 +1,19 @@
 import React from 'react';
 import { View, Text, Button, StyleSheet } from 'react-native';
+import { StackScreenProps } from '@react-navigation/stack';
+import { RootStackParamList } from '../../types';
 
-const Onboarding = ({ navigation }) => {
-    const handleGetStarted = () => {
-        navigation.navigate('Home');
-    };
+type OnboardingScreenProps = StackScreenProps<RootStackParamList, 'Onboarding'>;
 
-    return (
-        <View style={styles.container}>
-            <Text style={styles.title}>Welcome to the Digital Psychological Intervention System</Text>
-            <Text style={styles.description}>
-                This app provides you with AI-guided support, booking systems, psychoeducational resources, and peer support.
-            </Text>
-            <Button title="Get Started" onPress={handleGetStarted} />
-        </View>
-    );
-};
+const OnboardingScreen = ({ navigation }: OnboardingScreenProps) => (
+  <View style={styles.container}>
+    <Text>Onboarding Screen</Text>
+    <Button title="Go to Home" onPress={() => navigation.replace('Home')} />
+  </View>
+);
 
 const styles = StyleSheet.create({
-    container: {
-        flex: 1,
-        justifyContent: 'center',
-        alignItems: 'center',
-        padding: 20,
-    },
-    title: {
-        fontSize: 24,
-        fontWeight: 'bold',
-        textAlign: 'center',
-        marginBottom: 20,
-    },
-    description: {
-        fontSize: 16,
-        textAlign: 'center',
-        marginBottom: 40,
-    },
+  container: { flex: 1, justifyContent: 'center', alignItems: 'center' },
 });
 
-export default Onboarding;
+export default OnboardingScreen;

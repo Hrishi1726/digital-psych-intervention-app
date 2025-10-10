@@ -9,6 +9,11 @@ declare global {
       Home: undefined;
       // Example: Profile screen takes a 'userId'
       Profile: { userId: string };
+      Login: undefined;
+      SignUp: undefined;
+      Dashboard: undefined;
+      Assessment: { assessmentId: string };
+      Intervention: { interventionId: string; title: string };
     }
   }
 }

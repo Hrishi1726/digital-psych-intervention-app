@@ -68,7 +68,7 @@ Follow these instructions to get a copy of the project up and running on your lo
 
 1.  **Clone the repository:**
     ```sh
-    git clone https://github.com/your-username/digital-psych-intervention-app.git
+    git clone https://github.com/Hrishi1726/digital-psych-intervention-app.git
     cd digital-psych-intervention-app
     ```
 
@@ -139,7 +139,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## 📧 Contact
 
-Project Link: https://github.com/your-username/digital-psych-intervention-app
+Project Link: https://github.com/Hrishi1726/digital-psych-intervention-app
 
 <!--
 [PROMPT_SUGGESTION]Suggest some features for the AI-guided first-aid support.[/PROMPT_SUGGESTION]
