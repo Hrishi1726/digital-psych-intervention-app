@@ -1,20 +1,8 @@
 # Node
 node_modules/
 npm-debug.log
+yarn-debug.log
 yarn-error.log
-
-# Env files
-.env
-.env.local
-
-# IDE files
-.idea/
-.vscode/
-
-# Build artifacts
-android/app/build/
-android/build/
-ios/build/
 
 # Metro
 .metro-cache/
@@ -22,11 +10,32 @@ ios/build/
 # Jest
 coverage/
 
-# macOS
+# Env
+.env
+.env.local
+
+# Build artifacts
+build/
+
+# Android
+android/app/build/
+android/app/src/main/assets/index.android.bundle
+android/app/debug.keystore
+android/app/release.keystore
+android/.gradle/
+android/gradle.properties
+android/local.properties
+
+# iOS
+ios/build/
+ios/Pods/
+ios/DerivedData/
+*.xcworkspace
+
+# Editor-specific
+.vscode/
+.idea/
+*.iml
+
+# OS-specific
 .DS_Store
-
-# Other
-*.pem
-
-# Temporary files
-*.tmp
